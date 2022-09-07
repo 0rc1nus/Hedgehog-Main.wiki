@@ -22,4 +22,6 @@ Team members:
 * Owner | Gameplay developer: Orcinus
 * Art lead | Sound Designer: Ninni
 
+Note: this wiki is still WIP.
+
 If you have any questions or suggestions, you can join my discord server and put them either in the hedgehogs channel or the mod-suggestions channel!
