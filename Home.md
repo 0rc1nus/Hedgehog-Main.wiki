@@ -1,4 +1,5 @@
-Welcome to the Hedgehog-Main wiki!
+## Welcome to the Hedgehog-Main wiki!
+
 <p align="center">
 
   <a href="https://discord.gg/HSyVPZTFvF">
